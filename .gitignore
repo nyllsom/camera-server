@@ -1,0 +1,11 @@
+# ignore everything under init_data
+init_data/**
+
+# but keep the directory itself
+!init_data/
+
+# keep the mesh template file
+!init_data/textured.obj.template
+
+# ignore objects mapping file
+objects.txt

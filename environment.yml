@@ -1,0 +1,20 @@
+name: camera-server
+channels:
+  - conda-forge
+  - nvidia
+dependencies:
+  - python=3.12
+  - pip
+  - pip:
+      - numpy==1.26.4
+      - scipy==1.16.3
+      - opencv-contrib-python==4.11.0.86
+      - ultralytics==8.4.2
+      - fastapi==0.128.0
+      - uvicorn==0.40.0
+      - torch==2.9.1+cu130
+      - torchvision==0.24.1+cu130
+      - trimesh==4.10.1
+      - nvdiffrast==0.4.0
+      - pyorbbecsdk2==2.0.15
+      - xarm-python-sdk==1.17.3

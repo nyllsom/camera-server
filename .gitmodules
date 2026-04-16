@@ -1,0 +1,6 @@
+[submodule "foundationpose"]
+	path = foundationpose
+	url = https://github.com/NVlabs/FoundationPose
+[submodule "pyorbbecsdk"]
+	path = pyorbbecsdk
+	url = https://github.com/orbbec/pyorbbecsdk
